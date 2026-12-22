@@ -1,0 +1,472 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B1B2C300000000000000000D /* PanSergiuszStickersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1B2C300000000000000000E; };
+		B1B2C300000000000000000F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000010; };
+		B1B2C3000000000000000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000012; };
+		B1B2C3000000000000000013 /* Stickers.xcstickers in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000014; };
+		B1B2C3000000000000000015 /* StickersExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000016; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B1B2C3000000000000000007 /* 01-hello.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000001; };
+		B1B2C3000000000000000008 /* 02-heart.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000002; };
+		B1B2C3000000000000000009 /* 03-thumbs-up.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000003; };
+		B1B2C300000000000000000A /* 04-wow.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000004; };
+		B1B2C300000000000000000B /* 05-coffee.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000005; };
+		B1B2C300000000000000000C /* 06-laugh.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000006; };
+		B1B2C3000000000000000201 /* 07-kiss.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000101; };
+		B1B2C3000000000000000202 /* 08-sleepy.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000102; };
+		B1B2C3000000000000000203 /* 09-sad.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000103; };
+		B1B2C3000000000000000204 /* 10-thanks.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000104; };
+		B1B2C3000000000000000205 /* 11-angry.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000105; };
+		B1B2C3000000000000000206 /* 12-thinking.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000106; };
+		B1B2C3000000000000000207 /* 13-ok.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000107; };
+		B1B2C3000000000000000208 /* 14-hug.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000108; };
+		B1B2C3000000000000000209 /* 15-party.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C3000000000000000109; };
+		B1B2C300000000000000020A /* 16-shrug.png in Resources */ = {isa = PBXBuildFile; fileRef = B1B2C300000000000000010A; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B1B2C3000000000000000017 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B1B2C3000000000000000018;
+			proxyType = 1;
+			remoteGlobalIDString = B1B2C3000000000000000019;
+			remoteInfo = StickersExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B1B2C300000000000000001A /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B1B2C3000000000000000015 /* StickersExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B1B2C300000000000000001B /* PanSergiuszStickers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PanSergiuszStickers.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1B2C3000000000000000016 /* StickersExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StickersExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1B2C300000000000000000E /* PanSergiuszStickersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanSergiuszStickersApp.swift; sourceTree = "<group>"; };
+		B1B2C3000000000000000010 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B1B2C3000000000000000012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B1B2C3000000000000000014 /* Stickers.xcstickers */ = {isa = PBXFileReference; lastKnownFileType = folder.stickers; path = Stickers.xcstickers; sourceTree = "<group>"; };
+		B1B2C300000000000000001C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B1B2C3000000000000000001 /* 01-hello.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "01-hello.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000002 /* 02-heart.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "02-heart.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000003 /* 03-thumbs-up.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "03-thumbs-up.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000004 /* 04-wow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "04-wow.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000005 /* 05-coffee.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "05-coffee.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000006 /* 06-laugh.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "06-laugh.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000101 /* 07-kiss.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "07-kiss.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000102 /* 08-sleepy.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "08-sleepy.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000103 /* 09-sad.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "09-sad.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000104 /* 10-thanks.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "10-thanks.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000105 /* 11-angry.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "11-angry.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000106 /* 12-thinking.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "12-thinking.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000107 /* 13-ok.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "13-ok.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000108 /* 14-hug.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "14-hug.png"; sourceTree = "<group>"; };
+		B1B2C3000000000000000109 /* 15-party.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "15-party.png"; sourceTree = "<group>"; };
+		B1B2C300000000000000010A /* 16-shrug.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "16-shrug.png"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B1B2C300000000000000001D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B1B2C300000000000000001E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B1B2C300000000000000001F = {
+			isa = PBXGroup;
+			children = (
+				B1B2C3000000000000000020 /* PanSergiuszStickers */,
+				B1B2C3000000000000000021 /* StickersExtension */,
+				B1B2C3000000000000000022 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B1B2C3000000000000000020 /* PanSergiuszStickers */ = {
+			isa = PBXGroup;
+			children = (
+				B1B2C300000000000000000E /* PanSergiuszStickersApp.swift */,
+				B1B2C3000000000000000010 /* ContentView.swift */,
+				B1B2C3000000000000000023 /* Stickers */,
+				B1B2C3000000000000000012 /* Assets.xcassets */,
+			);
+			path = PanSergiuszStickers;
+			sourceTree = "<group>";
+		};
+		B1B2C3000000000000000023 /* Stickers */ = {
+			isa = PBXGroup;
+			children = (
+				B1B2C3000000000000000001 /* 01-hello.png */,
+				B1B2C3000000000000000002 /* 02-heart.png */,
+				B1B2C3000000000000000003 /* 03-thumbs-up.png */,
+				B1B2C3000000000000000004 /* 04-wow.png */,
+				B1B2C3000000000000000005 /* 05-coffee.png */,
+				B1B2C3000000000000000006 /* 06-laugh.png */,
+				B1B2C3000000000000000101 /* 07-kiss.png */,
+				B1B2C3000000000000000102 /* 08-sleepy.png */,
+				B1B2C3000000000000000103 /* 09-sad.png */,
+				B1B2C3000000000000000104 /* 10-thanks.png */,
+				B1B2C3000000000000000105 /* 11-angry.png */,
+				B1B2C3000000000000000106 /* 12-thinking.png */,
+				B1B2C3000000000000000107 /* 13-ok.png */,
+				B1B2C3000000000000000108 /* 14-hug.png */,
+				B1B2C3000000000000000109 /* 15-party.png */,
+				B1B2C300000000000000010A /* 16-shrug.png */,
+			);
+			path = Stickers;
+			sourceTree = "<group>";
+		};
+		B1B2C3000000000000000021 /* StickersExtension */ = {
+			isa = PBXGroup;
+			children = (
+				B1B2C3000000000000000014 /* Stickers.xcstickers */,
+				B1B2C300000000000000001C /* Info.plist */,
+			);
+			path = StickersExtension;
+			sourceTree = "<group>";
+		};
+		B1B2C3000000000000000022 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B1B2C300000000000000001B /* PanSergiuszStickers.app */,
+				B1B2C3000000000000000016 /* StickersExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B1B2C3000000000000000024 /* PanSergiuszStickers */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1B2C3000000000000000025;
+			buildPhases = (
+				B1B2C3000000000000000026 /* Sources */,
+				B1B2C300000000000000001D /* Frameworks */,
+				B1B2C3000000000000000027 /* Resources */,
+				B1B2C300000000000000001A /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B1B2C3000000000000000028 /* PBXTargetDependency */,
+			);
+			name = PanSergiuszStickers;
+			productName = PanSergiuszStickers;
+			productReference = B1B2C300000000000000001B /* PanSergiuszStickers.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B1B2C3000000000000000019 /* StickersExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1B2C3000000000000000029;
+			buildPhases = (
+				B1B2C300000000000000002A /* Sources */,
+				B1B2C300000000000000001E /* Frameworks */,
+				B1B2C300000000000000002B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StickersExtension;
+			productName = StickersExtension;
+			productReference = B1B2C3000000000000000016 /* StickersExtension.appex */;
+			productType = "com.apple.product-type.app-extension.messages-sticker-pack";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B1B2C3000000000000000018 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B1B2C3000000000000000024 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					B1B2C3000000000000000019 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = B1B2C300000000000000002C;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B1B2C300000000000000001F;
+			productRefGroup = B1B2C3000000000000000022 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B1B2C3000000000000000024 /* PanSergiuszStickers */,
+				B1B2C3000000000000000019 /* StickersExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B1B2C3000000000000000027 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1B2C3000000000000000011 /* Assets.xcassets in Resources */,
+				B1B2C3000000000000000007 /* 01-hello.png in Resources */,
+				B1B2C3000000000000000008 /* 02-heart.png in Resources */,
+				B1B2C3000000000000000009 /* 03-thumbs-up.png in Resources */,
+				B1B2C300000000000000000A /* 04-wow.png in Resources */,
+				B1B2C300000000000000000B /* 05-coffee.png in Resources */,
+				B1B2C300000000000000000C /* 06-laugh.png in Resources */,
+				B1B2C3000000000000000201 /* 07-kiss.png in Resources */,
+				B1B2C3000000000000000202 /* 08-sleepy.png in Resources */,
+				B1B2C3000000000000000203 /* 09-sad.png in Resources */,
+				B1B2C3000000000000000204 /* 10-thanks.png in Resources */,
+				B1B2C3000000000000000205 /* 11-angry.png in Resources */,
+				B1B2C3000000000000000206 /* 12-thinking.png in Resources */,
+				B1B2C3000000000000000207 /* 13-ok.png in Resources */,
+				B1B2C3000000000000000208 /* 14-hug.png in Resources */,
+				B1B2C3000000000000000209 /* 15-party.png in Resources */,
+				B1B2C300000000000000020A /* 16-shrug.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B1B2C300000000000000002B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1B2C3000000000000000013 /* Stickers.xcstickers in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B1B2C3000000000000000026 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1B2C300000000000000000D /* PanSergiuszStickersApp.swift in Sources */,
+				B1B2C300000000000000000F /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B1B2C300000000000000002A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B1B2C3000000000000000028 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B1B2C3000000000000000019 /* StickersExtension */;
+			targetProxy = B1B2C3000000000000000017;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B1B2C300000000000000002D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B1B2C300000000000000002E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B1B2C300000000000000002F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YX94DR995G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "pan Sergiusz";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "pan Sergiusz saves stickers to your Photos library so you can reuse them in any app and sync them across iPhone, iPad, and Mac.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pl.sergiuszmalcew.pansergiusz;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B1B2C3000000000000000030 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YX94DR995G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "pan Sergiusz";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "pan Sergiusz saves stickers to your Photos library so you can reuse them in any app and sync them across iPhone, iPad, and Mac.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pl.sergiuszmalcew.pansergiusz;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B1B2C3000000000000000031 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YX94DR995G;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StickersExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pl.sergiuszmalcew.pansergiusz.StickersExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B1B2C3000000000000000032 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YX94DR995G;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StickersExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pl.sergiuszmalcew.pansergiusz.StickersExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B1B2C300000000000000002C /* Build configuration list for PBXProject "PanSergiuszStickers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1B2C300000000000000002D /* Debug */,
+				B1B2C300000000000000002E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B1B2C3000000000000000025 /* Build configuration list for PBXNativeTarget "PanSergiuszStickers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1B2C300000000000000002F /* Debug */,
+				B1B2C3000000000000000030 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B1B2C3000000000000000029 /* Build configuration list for PBXNativeTarget "StickersExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1B2C3000000000000000031 /* Debug */,
+				B1B2C3000000000000000032 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B1B2C3000000000000000018 /* Project object */;
+}

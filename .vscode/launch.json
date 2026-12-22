@@ -1,0 +1,47 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "🚀 App Store: Live Status Dashboard",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "${workspaceFolder}/scripts/status.sh"
+    },
+    {
+      "name": "🚀 Publish: TestFlight (Auto-Bump & Upload)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "${workspaceFolder}/scripts/publish_testflight.sh --bump"
+    },
+    {
+      "name": "📦 Publish: TestFlight (Upload Current Build)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "${workspaceFolder}/scripts/publish_testflight.sh"
+    },
+    {
+      "name": "🔍 Publish: Validate IPA with Apple",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "${workspaceFolder}/scripts/publish_testflight.sh --validate-only"
+    },
+    {
+      "name": "📦 Publish: Archive Only (No Upload)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "${workspaceFolder}/scripts/publish_testflight.sh --archive-only"
+    },
+    {
+      "name": "🔑 App Store: Register Bundle IDs",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "${workspaceFolder}/scripts/status.sh --register-bundle-ids"
+    },
+    {
+      "name": "🛠 Build: iOS Simulator",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "xcodebuild build -project ${workspaceFolder}/PanSergiuszStickers.xcodeproj -scheme PanSergiuszStickers -destination 'generic/platform=iOS Simulator' CODE_SIGN_IDENTITY='' CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO"
+    }
+  ]
+}

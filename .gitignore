@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+*.xcarchive
+*.ipa
+DerivedData/
+raw_stickers/
+Screenshot *.png
+
+# Secrets & keys
+.env
+*.p8
+*.mobileprovision
+
+# macOS / Xcode user state
+.DS_Store
+xcuserdata/
+*.xcuserstate

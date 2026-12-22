@@ -1,0 +1,109 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "🚀 App Store: Live Status Dashboard",
+      "type": "shell",
+      "command": "${workspaceFolder}/scripts/status.sh",
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": true
+      }
+    },
+    {
+      "label": "🚀 Publish: TestFlight (Auto-Bump & Upload)",
+      "type": "shell",
+      "command": "${workspaceFolder}/scripts/publish_testflight.sh",
+      "args": ["--bump"],
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": true
+      }
+    },
+    {
+      "label": "📦 Publish: TestFlight (Upload Current Build)",
+      "type": "shell",
+      "command": "${workspaceFolder}/scripts/publish_testflight.sh",
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": true
+      }
+    },
+    {
+      "label": "🔍 Publish: Validate IPA with Apple",
+      "type": "shell",
+      "command": "${workspaceFolder}/scripts/publish_testflight.sh",
+      "args": ["--validate-only"],
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": true
+      }
+    },
+    {
+      "label": "📦 Publish: Archive Only (No Upload)",
+      "type": "shell",
+      "command": "${workspaceFolder}/scripts/publish_testflight.sh",
+      "args": ["--archive-only"],
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": true
+      }
+    },
+    {
+      "label": "🔑 App Store: Register Bundle IDs",
+      "type": "shell",
+      "command": "${workspaceFolder}/scripts/status.sh",
+      "args": ["--register-bundle-ids"],
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": true
+      }
+    },
+    {
+      "label": "Build: iOS Simulator",
+      "type": "shell",
+      "command": "xcodebuild build -project ${workspaceFolder}/PanSergiuszStickers.xcodeproj -scheme PanSergiuszStickers -destination 'generic/platform=iOS Simulator' CODE_SIGN_IDENTITY='' CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Clean: Build",
+      "type": "shell",
+      "command": "rm -rf ${workspaceFolder}/build",
+      "problemMatcher": []
+    }
+  ]
+}

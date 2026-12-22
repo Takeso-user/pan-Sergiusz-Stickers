@@ -1,0 +1,59 @@
+{
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "grid-size": "large"
+  },
+  "stickers": [
+    {
+      "filename": "01-hello.sticker"
+    },
+    {
+      "filename": "02-heart.sticker"
+    },
+    {
+      "filename": "03-thumbs-up.sticker"
+    },
+    {
+      "filename": "04-wow.sticker"
+    },
+    {
+      "filename": "05-coffee.sticker"
+    },
+    {
+      "filename": "06-laugh.sticker"
+    },
+    {
+      "filename": "07-kiss.sticker"
+    },
+    {
+      "filename": "08-sleepy.sticker"
+    },
+    {
+      "filename": "09-sad.sticker"
+    },
+    {
+      "filename": "10-thanks.sticker"
+    },
+    {
+      "filename": "11-angry.sticker"
+    },
+    {
+      "filename": "12-thinking.sticker"
+    },
+    {
+      "filename": "13-ok.sticker"
+    },
+    {
+      "filename": "14-hug.sticker"
+    },
+    {
+      "filename": "15-party.sticker"
+    },
+    {
+      "filename": "16-shrug.sticker"
+    }
+  ]
+}
